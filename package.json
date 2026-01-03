@@ -1,0 +1,18 @@
+{
+  "name": "narendra_kosireddy_web3_basics",
+  "version": "1.0.0",
+  "description": "Web3 basics project for hands-on blockchain development and documentation.",
+  "main": "scripts/checkBalance.js",
+  "type": "module",
+  "scripts": {
+    "checkBalance": "node scripts/checkBalance.js",
+    "sendTx": "node scripts/sendTx.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "ethers": "^6.16.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
